@@ -4,6 +4,14 @@ A three-page interactive Power BI dashboard on 48,917 loans. It shows which borr
 
 **Overall default rate: 11.64% (5,692 defaults)**
 
+## Business problem
+
+Every loan that is not repaid costs the lender money. If approval rules are too loose, losses go up. If they are too strict, the lender turns away good customers.
+
+**Question:** which borrowers and loans are most likely to default, and how should approval limits and interest rates change?
+
+**Who uses the answer:** the credit risk and underwriting teams.
+
 ## Dashboard
 
 ### Page 1: Credit Risk Overview
