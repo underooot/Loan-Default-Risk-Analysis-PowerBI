@@ -67,6 +67,6 @@ images/                        Dashboard screenshots
 
 Power BI (KPI cards, decomposition trees, scatter plots, slicers), Excel
 
-## Author
+## Contact
 
-Utkarsh Suman, PGDM (Analytics), SOIL School of Business Design | [LinkedIn](https://linkedin.com/in/utkarsh372)
+Utkarsh Suman | [LinkedIn](https://linkedin.com/in/utkarsh372)
